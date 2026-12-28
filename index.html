@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Business name]</title>
+  <meta name="description" content="[What you do] for [who you do it for], based in [city].">
+  <meta property="og:title" content="[Business name]">
+  <meta property="og:description" content="[What you do] for [who you do it for], based in [city].">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="name" href="#main">[Business name]</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="button" href="#contact">Contact us</a>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>[What you do] for [who you do it for].</h1>
+        <p class="lead">[One or two sentences on the problem you solve and what a customer has at the end of it.]</p>
+        <p class="actions">
+          <a class="button big" href="#contact">Get in touch</a>
+          <a class="more" href="#services">See our services</a>
+        </p>
+      </div>
+
+      <!-- Illustration. To use a photo instead, replace everything inside .hero-art with:
+           <img src="images/your-photo.jpg" alt="Describe the photo"> -->
+      <div class="hero-art">
+        <div class="shop" aria-hidden="true">
+          <svg viewBox="0 0 600 600">
+            <defs>
+              <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#eef2f4"/><stop offset="1" stop-color="#b4c0c8"/>
+              </linearGradient>
+            </defs>
+
+            <!-- ground, running past both edges, and the shop's shadow on it -->
+            <rect x="-2000" y="530" width="4600" height="80" fill="#a92812"/>
+            <path d="M90 530H548L600 566H150Z" fill="#8a1e0c"/>
+
+            <!-- walls -->
+            <path d="M510 100 548 114V530H510Z" fill="#cbc6c1"/>
+            <rect x="90" y="100" width="420" height="430" fill="#fff"/>
+            <rect x="90" y="112" width="420" height="12" fill="#e4e0dc"/>
+            <path d="M520 86 560 102V120L520 112Z" fill="#b5afa9"/>
+            <rect x="80" y="86" width="440" height="26" fill="#fff"/>
+            <rect x="80" y="108" width="440" height="4" fill="#d8d3ce"/>
+
+            <!-- sign board; the lettering is the .sign element below -->
+            <rect x="126" y="148" width="360" height="82" fill="#d8d3ce"/>
+            <rect x="120" y="142" width="360" height="82" fill="#16181d"/>
+
+            <!-- window -->
+            <rect x="120" y="336" width="214" height="150" fill="#16181d"/>
+            <path d="M127 343H223V479H127ZM231 343H327V479H231Z" fill="url(#glass)"/>
+            <path d="M174 343V376M279 343V376" stroke="#16181d" stroke-width="2"/>
+            <path d="M156 394a18 18 0 0 1 36 0ZM261 394a18 18 0 0 1 36 0Z" fill="#16181d"/>
+            <path d="M127 479V440L200 343H223V352L128 479ZM231 479V452L313 343H327V350L231 479Z" fill="#fff" opacity=".45"/>
+            <rect x="112" y="486" width="230" height="9" fill="#d8d3ce"/>
+            <rect x="120" y="495" width="214" height="35" fill="#eeebe8"/>
+
+            <!-- door -->
+            <rect x="364" y="336" width="106" height="194" fill="#16181d"/>
+            <rect x="378" y="350" width="78" height="128" fill="url(#glass)"/>
+            <path d="M378 478V440L440 350H456V362L378 478Z" fill="#fff" opacity=".45"/>
+            <path d="M400 398 417 380 434 398" fill="none" stroke="#16181d" stroke-width="1.5"/>
+            <rect x="392" y="397" width="50" height="25" rx="2" fill="#fff"/>
+            <text x="417" y="414.500" text-anchor="middle" font-size="14" font-weight="600" fill="#16181d">Open</text>
+            <rect x="458" y="440" width="5" height="34" rx="2.500" fill="#cbc6c1"/>
+            <path d="M354 526H480L486 540H348Z" fill="#e4e0dc"/>
+
+            <!-- awning and the shade under it -->
+            <path d="M98 316H510V346L118 352Z" fill="#16181d" opacity=".16"/>
+            <g fill="#d9381e">
+              <path d="M104 246H153L141 314a26.500 18 0 0 1-53 0Z"/>
+              <path d="M202 246H251L247 314a26.500 18 0 0 1-53 0Z"/>
+              <path d="M300 246H349L353 314a26.500 18 0 0 1-53 0Z"/>
+              <path d="M398 246H447L459 314a26.500 18 0 0 1-53 0Z"/>
+            </g>
+            <g fill="#fff">
+              <path d="M153 246H202L194 314a26.500 18 0 0 1-53 0Z"/>
+              <path d="M251 246H300V314a26.500 18 0 0 1-53 0Z"/>
+              <path d="M349 246H398L406 314a26.500 18 0 0 1-53 0Z"/>
+              <path d="M447 246H496L512 314a26.500 18 0 0 1-53 0Z"/>
+            </g>
+            <path d="M88 314H512" stroke="#16181d" stroke-opacity=".14" stroke-width="2"/>
+            <rect x="102" y="240" width="396" height="8" fill="#16181d"/>
+
+            <!-- potted shrub -->
+            <path d="M34 556H112L150 574H60Z" fill="#8a1e0c"/>
+            <path d="M73 500V440" stroke="#16181d" stroke-width="5"/>
+            <circle cx="73" cy="420" r="42" fill="#24483a"/>
+            <path d="M73 378a42 42 0 0 0-30 71 46 46 0 0 1 52-65 42 42 0 0 0-22-6Z" fill="#3c6b57"/>
+            <path d="M42 496H104L97 558H49Z" fill="#fff"/>
+            <path d="M84 496H104L97 558H81Z" fill="#d8d3ce"/>
+            <rect x="38" y="490" width="70" height="12" fill="#fff"/>
+            <rect x="38" y="500" width="70" height="3" fill="#d8d3ce"/>
+          </svg>
+          <span class="sign">[Business name]</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="band">
+      <h2>What we do</h2>
+      <!-- To add a service, copy one <li>…</li> block. -->
+      <ul class="services">
+        <li>
+          <h3>[First service]</h3>
+          <p>[What is included, who it suits, and how long it usually takes.]</p>
+          <p class="price">[Price, or “Ask for a quote”]</p>
+        </li>
+        <li>
+          <h3>[Second service]</h3>
+          <p>[What is included, who it suits, and how long it usually takes.]</p>
+          <p class="price">[Price, or “Ask for a quote”]</p>
+        </li>
+        <li>
+          <h3>[Third service]</h3>
+          <p>[What is included, who it suits, and how long it usually takes.]</p>
+          <p class="price">[Price, or “Ask for a quote”]</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="process" class="band tint">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Tell us what you need</h3>
+          <p>Call or email with a short description. We reply within [one working day].</p>
+        </li>
+        <li>
+          <h3>Agree the plan</h3>
+          <p>You get [a written quote] covering the work, the price and the dates before anything starts.</p>
+        </li>
+        <li>
+          <h3>We do the work</h3>
+          <p>[What happens next, who the customer deals with, and what you do once the job is finished.]</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="about" class="band about">
+      <div>
+        <h2>About [Business name]</h2>
+        <p class="lead">[Why the business exists, in two or three sentences. Who started it, and what they wanted to do better.]</p>
+        <p>[Your experience, training or approach. Use specific facts a customer can check.]</p>
+        <dl>
+          <div><dt>Started</dt><dd>[Year]</dd></div>
+          <div><dt>Based in</dt><dd>[City]</dd></div>
+          <div><dt>We cover</dt><dd>[Area or “Online”]</dd></div>
+        </dl>
+      </div>
+      <!-- Use a real quote, with the customer's permission, or delete this <figure>. -->
+      <figure>
+        <blockquote>“[One or two sentences from a real customer.]”</blockquote>
+        <figcaption>[Customer name], [their company or town]</figcaption>
+      </figure>
+    </section>
+
+    <section id="questions" class="band faq">
+      <h2>Common questions</h2>
+      <div>
+        <details open>
+          <summary>How much does it cost?</summary>
+          <p>[Your usual price range, and what makes a job cost more or less.]</p>
+        </details>
+        <details>
+          <summary>How soon can you start?</summary>
+          <p>[Your typical lead time.]</p>
+        </details>
+        <details>
+          <summary>How do I pay?</summary>
+          <p>[Payment methods, deposit, and when the balance is due.]</p>
+        </details>
+        <details>
+          <summary>What if I need to change or cancel?</summary>
+          <p>[Your change and cancellation terms.]</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="band contact">
+      <div>
+        <h2>Tell us what you need</h2>
+        <!-- Change the address and number in the href as well as the visible text. -->
+        <p class="direct">
+          <a href="mailto:hello@example.com">[hello@example.com]</a>
+          <a href="tel:+000000000000">[+00 00000 00000]</a>
+        </p>
+      </div>
+      <dl>
+        <div><dt>Address</dt><dd>[Street address]<br>[City and postcode]</dd></div>
+        <div><dt>Hours</dt><dd>[Monday to Friday, 9:00 to 18:00]</dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 [Business name]</p>
+    <p>[Company registration or tax number, if you need to show one]</p>
+  </footer>
+
+  <!-- Highlights anything still in [square brackets]. Delete this line before you launch. -->
+  <script src="placeholders.js"></script>
+</body>
+</html>
